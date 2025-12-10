@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "标签收藏",
+  "version": "1.0",
+  "description": "快速保存当前窗口的所有标签页，并支持分组管理。",
+  "permissions": [
+    "tabs",
+    "storage"
+  ],
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "标签收藏",
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="搜索已收藏的页面...">
+    </div>
+
+    <div class="action-bar">
+      <button id="saveAllBtn" class="btn primary" title="收藏当前窗口所有标签">
+        📚 存所有
+      </button>
+      <button id="saveCurrentBtn" class="btn secondary" title="仅收藏当前活动的标签页">
+        🔖 存当前
+      </button>
+      <button id="createGroupBtn" class="btn outline" title="新建空白分组">
+        ➕ 建分组
+      </button>
+    </div>
+
+    <div class="stat-line">已收藏分组: <span id="groupCount">0</span></div>
+    
+    <hr>
+
+    <div id="groupList" class="group-list">
+      </div>
+  </div>
+
+  <div id="modalOverlay" class="modal-overlay hidden">
+    <div class="modal">
+      <h3>选择要存入的分组</h3>
+      <select id="groupSelect"></select>
+      <div class="modal-actions">
+        <button id="modalCancel" class="btn text">取消</button>
+        <button id="modalConfirm" class="btn primary">确定</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
